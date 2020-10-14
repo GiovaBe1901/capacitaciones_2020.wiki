@@ -1,2 +1,0 @@
-Se nos pidió modificar un archivo con los controles del duckiebot. Esta actividad semanal también contemplaba aprender ocupar git, siendo mas especifico a clonar repositorios y actualizar los cambios en el git. 
-No presento mayor dificultad modificar los controles del duckiebot pues con el ejemplo de como moverse con la de "w" quedo claro como realizar el resto, ni tampoco el uso de git (fue de mucha ayuda el tutorial de Git subido en material docente y la clase para esto último). 
