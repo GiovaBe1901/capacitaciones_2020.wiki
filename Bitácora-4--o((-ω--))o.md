@@ -1,6 +1,6 @@
 ## Misión semanal
 
-El desafió de esta semana esta relacionado con la visión 3D. Consiste en utilizar un detector de patos (realizado en la actividad pasada) que calcule la distancia e implementar un freno de emergencia en caso de estar muy cerca de un pato.
+El desafio de esta semana está relacionado con la visión 3D. Consiste en utilizar un detector de patos (realizado en la actividad pasada) que calcule la distancia e implementar un freno de emergencia en caso de estar muy cerca de un pato.
 
 ## Como enfrente el desafío
 
